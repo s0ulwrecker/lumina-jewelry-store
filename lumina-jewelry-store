@@ -1,0 +1,17 @@
+lumina-jewelry-store/
+├── index.html              # Homepage, Hero, Featured Products, Testimonials
+├── about.html              # Brand Story, Craftsmanship, Materials
+├── products.html           # Full Catalog, Category Filters, Reviews
+├── contact.html            # Contact Form, Interactive Map, Social Links
+├── css/
+│   └── styles.css          # Complete responsive UI, Cart Drawer, AI Chat Widget
+├── js/
+│   ├── products-data.js    # Product catalog & curated high-res Unsplash imagery
+│   ├── app.js              # Cart state, UI rendering, GCash Checkout, Order Tracking
+│   └── chatbot.js          # AI Jewelry Stylist & Customer Support Assistant
+├── api/
+│   └── proxy.js            # Vercel Serverless Backend (CORS & API Key security)
+├── gas/
+│   └── Code.gs             # Google Apps Script (Reads/Writes JSON files in Google Drive)
+├── vercel.json             # Vercel routing & security headers
+└── sitemap.xml             # Google Search Engine Optimization (SEO)
